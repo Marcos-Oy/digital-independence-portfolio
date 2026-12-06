@@ -24,6 +24,7 @@ export type Database = {
           rating: number
           service: string
         }
+        ComputedFields: never
         Insert: {
           city: string
           comment: string
@@ -52,6 +53,7 @@ export type Database = {
           source: string
           translated: string
         }
+        ComputedFields: never
         Insert: {
           cache_key: string
           created_at?: string
@@ -75,6 +77,7 @@ export type Database = {
           status: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           id: string
           message: string
