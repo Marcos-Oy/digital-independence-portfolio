@@ -77,12 +77,12 @@ const FundadorView = () => {
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="https://www.moyarzo.cl"
+                  href="https://www.marcosoyarzo.cl"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-card border border-border text-sm font-medium px-4 py-2 rounded-lg hover:border-primary hover:text-primary transition-colors"
                 >
-                  <Globe className="w-4 h-4" /> moyarzo.cl
+                  <Globe className="w-4 h-4" /> marcosoyarzo.cl
                 </a>
                 <a
                   href="https://www.linkedin.com/in/marcos-alberto-o-766456170/"
