@@ -13,7 +13,6 @@ import PrivacidadView from "@/views/PrivacidadView";
 import ServicioRouteView from "@/views/ServicioRouteView";
 import DiagnosticoView from "@/views/DiagnosticoView";
 import NotFoundView from "@/views/NotFoundView";
-import WhatsAppButtonView from "@/views/WhatsAppButtonView";
 import ChatBotView from "@/views/ChatBotView";
 import WelcomeModalView from "@/views/WelcomeModalView";
 import CookieNoticeView from "@/views/CookieNoticeView";
@@ -73,7 +72,6 @@ const AppLayout = () => {
     <>
       <ScrollToTop />
       <AnimatedRoutes />
-      {!hideChrome && <WhatsAppButtonView />}
       {!hideChat && <ChatBotView />}
       {!hideChat && <FloatingBookingCta label={isLandingFunnel ? "Quiero mi diagnóstico" : undefined} />}
       {!hideWelcomeModal && <WelcomeModalView />}

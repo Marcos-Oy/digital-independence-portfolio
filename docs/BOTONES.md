@@ -29,19 +29,6 @@ El efecto se monta solo en los botones que llevan alguna de estas dos clases:
 El montaje global los encuentra tanto si ya existían al cargar como si aparecen
 después (cambio de página, modal abierto), gracias a un `MutationObserver`.
 
-## Excepción: la burbuja de WhatsApp
-
-La burbuja de WhatsApp (`src/views/WhatsAppButtonView.tsx`) **no lleva
-`cta-estrella`**. A pedido del dueño del sitio parpadea como una llamada
-entrante: dos ondas que salen del círculo, un flash de brillo y el auricular
-que se menea como teléfono sonando.
-
-Todo eso vive en `src/index.css` bajo las clases `.wa-llamada`,
-`.wa-llamada__onda` y `.wa-llamada__auricular` (keyframes `wa-onda`,
-`wa-destello`, `wa-auricular`; ciclo de 2,6 s). Si algún día vuelve a querer la
-luz del borde, hay que devolverle la clase `cta-estrella` y quitar esas tres
-clases.
-
 ## Excepción: el botón "Volver a Servicios"
 
 El enlace **← Volver a Servicios** que encabeza cada página de servicio

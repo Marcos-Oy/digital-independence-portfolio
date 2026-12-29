@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import LandingHeroImage from "@/views/landing/LandingHeroImage";
+import LandingVsl from "@/views/landing/LandingVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import CloudProvidersSection from "@/views/shared/CloudProvidersSection";
 import CloudServicesSection from "@/views/shared/CloudServicesSection";
@@ -29,7 +29,6 @@ import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
-import nubeHero from "@/assets/services/arq-hero.jpg";
 import nubeProblema from "@/assets/services/arq-solucion.jpg";
 import nubeSolucion from "@/assets/services/int-hero.jpg";
 import nubeResultado from "@/assets/services/td-resultado.jpg";
@@ -124,10 +123,7 @@ const MigracionNubeLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingHeroImage
-            src={nubeHero}
-            alt="Consultor explicando en una pizarra una arquitectura de nube con servidores, bases de datos y dispositivos"
-          />
+          <LandingVsl slug="migracion-administracion-nube" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

@@ -176,7 +176,7 @@ export const useDiagnosticoController = () => {
       setIsLoading(false);
       setIsTyping(false);
       await typeAssistantMessage(
-        "Disculpa, tuve un problema para conectar. Vuelve a escribirme en un momento o usa el botón de WhatsApp del sitio."
+        "Disculpa, tuve un problema para conectar. Vuelve a escribirme en un momento o déjanos tus datos en el formulario del sitio."
       );
     }
   };

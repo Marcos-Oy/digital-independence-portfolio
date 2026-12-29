@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import LandingHeroImage from "@/views/landing/LandingHeroImage";
+import LandingVsl from "@/views/landing/LandingVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import CommercialStrategyServicesSection from "@/views/shared/CommercialStrategyServicesSection";
 import LandingHeader from "@/views/landing/LandingHeader";
@@ -25,7 +25,6 @@ import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
-import comHero from "@/assets/services/td-cta.jpg";
 import comProblema from "@/assets/services/web-problema-busqueda.jpg";
 import comSolucion from "@/assets/services/dt-solucion.jpg";
 import comResultado from "@/assets/services/web-resultado-crecimiento.jpg";
@@ -120,10 +119,7 @@ const EstrategiaComercialLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingHeroImage
-            src={comHero}
-            alt="Consultor revisando en una tablet la estrategia comercial junto a una emprendedora"
-          />
+          <LandingVsl slug="estrategia-comercial" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

@@ -160,7 +160,7 @@ Debe devolver `200` con SSE `data: {...}` chunks y un `data: [DONE]` final.
 4. Parsea SSE línea por línea (`data: {...}`). Para cada `delta.content`
    acumula en `assistantText` y reemplaza el contenido del último mensaje
    assistant (no agrega uno nuevo por token).
-5. Si el stream falla → muestra un mensaje fijo dirigiendo al WhatsApp.
+5. Si el stream falla → muestra un mensaje fijo dirigiendo al formulario, Instagram o correo.
 
 ### Bloques importantes
 

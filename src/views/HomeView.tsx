@@ -19,7 +19,7 @@ import ReviewsView from "@/views/ReviewsView";
 import logoVertical from "@/assets/motiarzo-logo-vertical.webp";
 import bannerHero from "@/assets/banner-hero.png";
 import bannerPlan360 from "@/assets/banner-plan360.png";
-import { ChevronRight, ChevronDown, Instagram, Facebook, Linkedin, Mail, Search, X } from "lucide-react";
+import { ChevronRight, ChevronDown, Instagram, Facebook, Linkedin, Mail, Phone, Search, X } from "lucide-react";
 import { AREAS, SERVICES, type ServiceArea } from "@/models/services";
 import { filterAndSortServices } from "@/models/serviceSearch";
 import { FAQS } from "@/models/faq";
@@ -424,7 +424,16 @@ const HomeView = () => {
                 Preguntas frecuentes
               </h2>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Si tu pregunta no está aquí, escríbenos por WhatsApp. Respondemos personalmente.
+                Si tu pregunta no está aquí, déjanos tus datos en el formulario o escríbenos por{" "}
+                <a
+                  href="https://www.instagram.com/_marcos.oyarzo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary font-semibold hover:underline"
+                >
+                  Instagram
+                </a>
+                . Respondemos personalmente.
               </p>
             </ScrollReveal>
 
@@ -495,6 +504,15 @@ const HomeView = () => {
                     >
                       <Mail className="w-4 h-4" />
                       <span>contacto@motiarzo.cl</span>
+                    </a>
+                    <span className="hidden sm:block text-border">·</span>
+                    <a
+                      href="tel:+56928362758"
+                      aria-label="Llamar al +56 9 2836 2758"
+                      className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors duration-200"
+                    >
+                      <Phone className="w-4 h-4" />
+                      <span className="whitespace-nowrap">Llamadas: +56 9 2836 2758</span>
                     </a>
                   </div>
 

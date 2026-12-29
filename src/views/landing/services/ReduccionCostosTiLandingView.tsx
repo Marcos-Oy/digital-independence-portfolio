@@ -18,7 +18,7 @@ import {
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
 import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
-import LandingHeroImage from "@/views/landing/LandingHeroImage";
+import LandingVsl from "@/views/landing/LandingVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
@@ -29,7 +29,6 @@ import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
-import costosHero from "@/assets/services/costos-hero.jpg";
 import costosProblema from "@/assets/services/costos-problema.jpg";
 import costosSolucion from "@/assets/services/costos-solucion.jpg";
 import costosResultado from "@/assets/services/costos-resultado.jpg";
@@ -271,10 +270,7 @@ const ReduccionCostosTiLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingHeroImage
-            src={costosHero}
-            alt="Consultor TI revisando los costos tecnológicos de una empresa en una oficina moderna y luminosa"
-          />
+          <LandingVsl slug="optimizacion-costos-ti" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

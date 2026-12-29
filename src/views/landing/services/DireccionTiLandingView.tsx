@@ -18,7 +18,7 @@ import {
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
 import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
-import LandingHeroImage from "@/views/landing/LandingHeroImage";
+import LandingVsl from "@/views/landing/LandingVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
@@ -29,7 +29,6 @@ import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
-import dtHero from "@/assets/services/dt-hero.jpg";
 import dtProblema from "@/assets/services/dt-problema.jpg";
 import dtSolucion from "@/assets/services/dt-solucion.jpg";
 import dtResultado from "@/assets/services/dt-resultado.jpg";
@@ -243,10 +242,7 @@ const DireccionTiLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingHeroImage
-            src={dtHero}
-            alt="Líder tecnológico presentando la estrategia TI de una empresa en una sala moderna y luminosa"
-          />
+          <LandingVsl slug="direccion-ti" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

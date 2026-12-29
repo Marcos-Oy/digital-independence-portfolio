@@ -32,7 +32,7 @@ gradient-brand → Aclaración final (centrado).
   SIN la imagen bannerHero (exclusiva del home).
 - Tipografía: pill + h1/h2 font-heading extrabold, párrafos text-muted-foreground.
 - CTAs: Button `gradient-brand` → `https://independencia-digital.systeme.io/registro`
-  (Agendar diagnóstico). WhatsApp SOLO para contacto general.
+  (Agendar diagnóstico). El sitio no usa WhatsApp como contacto: formulario (CRM) o Instagram.
 
 ## SEO por ruta
 Usar SIEMPRE `<PageMeta>` (`src/views/shared/PageMeta.tsx`): title, description,
