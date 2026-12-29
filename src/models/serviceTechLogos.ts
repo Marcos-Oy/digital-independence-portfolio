@@ -76,6 +76,20 @@ import spark from "@/assets/logos/spark.png";
 import canva from "@/assets/logos/canva.png";
 import capcut from "@/assets/logos/capcut.png";
 import systeme from "@/assets/logos/systeme.png";
+import googleworkspace from "@/assets/logos/googleworkspace.png";
+import googledocs from "@/assets/logos/googledocs.png";
+import googlesheets from "@/assets/logos/googlesheets.png";
+import googleslides from "@/assets/logos/googleslides.png";
+import chromebook from "@/assets/logos/chromebook.png";
+import microsoft365 from "@/assets/logos/microsoft365.png";
+import word from "@/assets/logos/word.png";
+import powerpoint from "@/assets/logos/powerpoint.png";
+import sharepoint from "@/assets/logos/sharepoint.png";
+import copilot from "@/assets/logos/copilot.png";
+import apple from "@/assets/logos/apple.png";
+import meta from "@/assets/logos/meta.png";
+import googleads from "@/assets/logos/googleads.png";
+import planner from "@/assets/logos/planner.png";
 
 export interface TechLogo {
   src: string;
@@ -163,13 +177,45 @@ const LOGOS = {
   canva: { src: canva, alt: "Canva" },
   capcut: { src: capcut, alt: "CapCut" },
   systeme: { src: systeme, alt: "Systeme" },
+  googleworkspace: { src: googleworkspace, alt: "Google Workspace" },
+  googledocs: { src: googledocs, alt: "Google Docs" },
+  googlesheets: { src: googlesheets, alt: "Google Sheets" },
+  googleslides: { src: googleslides, alt: "Google Slides" },
+  chromebook: { src: chromebook, alt: "Chromebook" },
+  microsoft365: { src: microsoft365, alt: "Microsoft 365" },
+  word: { src: word, alt: "Word" },
+  powerpoint: { src: powerpoint, alt: "PowerPoint" },
+  sharepoint: { src: sharepoint, alt: "SharePoint" },
+  copilot: { src: copilot, alt: "Microsoft Copilot" },
+  apple: { src: apple, alt: "Apple" },
+  meta: { src: meta, alt: "Meta" },
+  googleads: { src: googleads, alt: "Google Ads" },
+  planner: { src: planner, alt: "Microsoft Planner" },
 } satisfies Record<string, TechLogo>;
 
 export const SERVICE_TECH_LOGOS: Record<string, TechLogoGroup[]> = {
+  "ecosistemas-de-trabajo": [
+    {
+      label: "Ecosistema Google",
+      logos: [LOGOS.googleworkspace, LOGOS.gmail, LOGOS.googledrive, LOGOS.googledocs, LOGOS.googlesheets, LOGOS.googleslides, LOGOS.googlemeet, LOGOS.gemini],
+    },
+    {
+      label: "Ecosistema Microsoft",
+      logos: [LOGOS.microsoft365, LOGOS.outlook, LOGOS.onedrive, LOGOS.sharepoint, LOGOS.word, LOGOS.excel, LOGOS.powerpoint, LOGOS.teams, LOGOS.planner, LOGOS.copilot],
+    },
+    {
+      label: "Equipos",
+      logos: [LOGOS.windows11, LOGOS.apple, LOGOS.chromebook, LOGOS.hp, LOGOS.lenovo],
+    },
+  ],
   "estrategia-comercial": [
     {
       label: "Imagen, contenido y web",
       logos: [LOGOS.canva, LOGOS.capcut, LOGOS.chatgpt, LOGOS.google, LOGOS.wordpress, LOGOS.systeme],
+    },
+    {
+      label: "Cuentas publicitarias",
+      logos: [LOGOS.meta, LOGOS.googleads],
     },
     {
       label: "CRM y ventas",
@@ -183,7 +229,7 @@ export const SERVICE_TECH_LOGOS: Record<string, TechLogoGroup[]> = {
   "arquitectura-ti": [
     {
       label: "Plataformas que ordenamos y configuramos",
-      logos: [LOGOS.microsoft, LOGOS.google, LOGOS.outlook, LOGOS.gmail, LOGOS.onedrive, LOGOS.googledrive, LOGOS.teams, LOGOS.cloudflare, LOGOS.hostinger, LOGOS.nicchile],
+      logos: [LOGOS.microsoft365, LOGOS.googleworkspace, LOGOS.outlook, LOGOS.gmail, LOGOS.onedrive, LOGOS.sharepoint, LOGOS.googledrive, LOGOS.teams, LOGOS.cloudflare, LOGOS.hostinger, LOGOS.nicchile],
     },
   ],
   "transformacion-digital": [

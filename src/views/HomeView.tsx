@@ -120,7 +120,7 @@ const HomeView = () => {
             style={{ animationDelay: "0.1s" }}
           >
             Diseñamos y construimos con servicios integrales tu{" "}
-            <span className="text-primary">infraestructura <span className="text-secondary">digital</span></span>
+            <span className="text-primary">infraestructura <span className="text-brand-green">digital</span></span>
           </h1>
 
           <p
@@ -297,7 +297,7 @@ const HomeView = () => {
                 Tecnología que resuelve problemas reales
               </h2>
               <p className="text-muted-foreground">
-                14 soluciones especializadas en 6 áreas. Cada una pensada en tu operación diaria, no en la tecnología por sí sola.
+                15 soluciones especializadas en 6 áreas. Cada una pensada en tu operación diaria, no en la tecnología por sí sola.
               </p>
             </ScrollReveal>
 

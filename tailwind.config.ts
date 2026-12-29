@@ -55,6 +55,7 @@ export default {
           DEFAULT: "hsl(var(--tech-carousel))",
           foreground: "hsl(var(--tech-carousel-foreground))",
         },
+        "brand-green": "hsl(var(--brand-green) / <alpha-value>)",
         "brand-deep": "hsl(var(--brand-deep) / <alpha-value>)",
         "brand-foreground": "hsl(var(--brand-foreground) / <alpha-value>)",
         sidebar: {

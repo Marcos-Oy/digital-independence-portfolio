@@ -10,6 +10,7 @@ import ArquitecturaTiServiceView from "@/views/services/ArquitecturaTiServiceVie
 import TransformacionDigitalServiceView from "@/views/services/TransformacionDigitalServiceView";
 import DireccionTiServiceView from "@/views/services/DireccionTiServiceView";
 import IaCorporativaServiceView from "@/views/services/IaCorporativaServiceView";
+import EcosistemasTrabajoServiceView from "@/views/services/EcosistemasTrabajoServiceView";
 import EstrategiaComercialServiceView from "@/views/services/EstrategiaComercialServiceView";
 import MigracionNubeServiceView from "@/views/services/MigracionNubeServiceView";
 import IntegracionPlataformasServiceView from "@/views/services/IntegracionPlataformasServiceView";
@@ -30,6 +31,7 @@ const ServicioRouteView = () => {
   if (slug === "transformacion-digital") return <TransformacionDigitalServiceView />;
   if (slug === "direccion-ti") return <DireccionTiServiceView />;
   if (slug === "ia-corporativa") return <IaCorporativaServiceView />;
+  if (slug === "ecosistemas-de-trabajo") return <EcosistemasTrabajoServiceView />;
   if (slug === "estrategia-comercial") return <EstrategiaComercialServiceView />;
   if (slug === "migracion-administracion-nube") return <MigracionNubeServiceView />;
   if (slug === "integracion-plataformas") return <IntegracionPlataformasServiceView />;

@@ -91,6 +91,20 @@ import transbankLogo from "@/assets/logos/transbank.png";
 import salesforceLogo from "@/assets/logos/salesforce.png";
 import sapLogo from "@/assets/logos/sap.png";
 import softlandLogo from "@/assets/logos/softland.png";
+import googleworkspaceLogo from "@/assets/logos/googleworkspace.png";
+import googledocsLogo from "@/assets/logos/googledocs.png";
+import googlesheetsLogo from "@/assets/logos/googlesheets.png";
+import googleslidesLogo from "@/assets/logos/googleslides.png";
+import chromebookLogo from "@/assets/logos/chromebook.png";
+import microsoft365Logo from "@/assets/logos/microsoft365.png";
+import wordLogo from "@/assets/logos/word.png";
+import powerpointLogo from "@/assets/logos/powerpoint.png";
+import sharepointLogo from "@/assets/logos/sharepoint.png";
+import copilotLogo from "@/assets/logos/copilot.png";
+import appleLogo from "@/assets/logos/apple.png";
+import metaLogo from "@/assets/logos/meta.png";
+import googleadsLogo from "@/assets/logos/googleads.png";
+import plannerLogo from "@/assets/logos/planner.png";
 
 const baseLogos = [
   { src: microsoftLogo, alt: "Microsoft" },
@@ -185,6 +199,20 @@ const baseLogos = [
   { src: salesforceLogo, alt: "Salesforce" },
   { src: sapLogo, alt: "SAP" },
   { src: softlandLogo, alt: "Softland ERP" },
+  { src: googleworkspaceLogo, alt: "Google Workspace" },
+  { src: googledocsLogo, alt: "Google Docs" },
+  { src: googlesheetsLogo, alt: "Google Sheets" },
+  { src: googleslidesLogo, alt: "Google Slides" },
+  { src: chromebookLogo, alt: "Chromebook" },
+  { src: microsoft365Logo, alt: "Microsoft 365" },
+  { src: wordLogo, alt: "Word" },
+  { src: powerpointLogo, alt: "PowerPoint" },
+  { src: sharepointLogo, alt: "SharePoint" },
+  { src: copilotLogo, alt: "Microsoft Copilot" },
+  { src: appleLogo, alt: "Apple" },
+  { src: metaLogo, alt: "Meta" },
+  { src: googleadsLogo, alt: "Google Ads" },
+  { src: plannerLogo, alt: "Microsoft Planner" },
 ];
 
 // Fisher-Yates shuffle for randomized order on each load

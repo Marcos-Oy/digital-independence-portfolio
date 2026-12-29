@@ -20,6 +20,7 @@ import {
   BarChart3,
   CloudUpload,
   Target,
+  Laptop,
   type LucideIcon,
 } from "lucide-react";
 import imgArquitectura from "@/assets/services/arquitectura-ti.jpg";
@@ -32,6 +33,7 @@ import imgCiberseguridad from "@/assets/services/ciberseguridad.jpg";
 import imgVigilancia from "@/assets/services/vigilancia-innovacion.jpg";
 import imgIA from "@/assets/services/ia-corporativa.jpg";
 import imgMigracionNube from "@/assets/services/migracion-administracion-nube.jpg";
+import imgEcosistemas from "@/assets/services/ecosistemas-de-trabajo.jpg";
 import imgEstrategiaComercial from "@/assets/services/estrategia-comercial.jpg";
 import imgIntegracionPlataformas from "@/assets/services/integracion-plataformas.jpg";
 import imgAutomatizacion from "@/assets/services/automatizacion-procesos.jpg";
@@ -83,6 +85,7 @@ const SERVICE_IMAGES: Record<string, string> = {
   "vigilancia-innovacion": imgVigilancia,
   "ia-corporativa": imgIA,
   "migracion-administracion-nube": imgMigracionNube,
+  "ecosistemas-de-trabajo": imgEcosistemas,
   "estrategia-comercial": imgEstrategiaComercial,
   "integracion-plataformas": imgIntegracionPlataformas,
   "automatizacion-procesos": imgAutomatizacion,
@@ -477,6 +480,45 @@ const RAW_SERVICES: Omit<Service, "image">[] = [
     segments: ["pymes", "empresas", "publico"],
   },
   {
+    slug: "ecosistemas-de-trabajo",
+    title: "Ecosistemas de Trabajo: Google o Microsoft",
+    shortTitle: "Ecosistemas de Trabajo",
+    navLabel: "¿Google o Microsoft?",
+    area: "estrategia-direccion-ti",
+    areaLabel: "Estrategia y Dirección TI",
+    icon: Laptop,
+    tagline: "El ecosistema, los correos y los equipos que le convienen a tu empresa.",
+    summary:
+      "Comparamos Google Workspace y Microsoft 365 según tu operación y tus costos: correos, archivos, licencias y equipos Windows, MacBook o Chromebook.",
+    description:
+      "Te asesoramos para elegir el ecosistema de trabajo de tu empresa. Comparamos Google Workspace y Microsoft 365 herramienta por herramienta, calculamos el costo completo (licencias, migración, capacitación y equipos), definimos cómo deben quedar tus correos con dominio propio y qué computador necesita cada puesto: Windows, MacBook o Chromebook.",
+    approach:
+      "Partimos por revisar qué correos, programas, licencias y equipos usas hoy. Con eso comparamos ambos ecosistemas contra tu operación real, calculamos el costo por persona y te entregamos una recomendación con sus razones. Si decides cambiarte, planificamos el traslado por etapas y acompañamos a tu equipo.",
+    addedValue: [
+      "Comparamos con los mismos criterios y sin favoritos: recomendamos lo que calza con tu operación.",
+      "Calculamos el costo completo, no solo el precio de la licencia.",
+      "Definimos el equipo por puesto de trabajo, para que no compres de más ni de menos.",
+    ],
+    rightClient:
+      "Emprendedor, PyME o empresa que necesita decidir entre Google y Microsoft, ordenar sus correos o comprar computadores para su equipo.",
+    valuePromise:
+      "Un ecosistema elegido con razones, correos con tu dominio, costos claros y el computador correcto para cada puesto.",
+    painPoints: [
+      "Le escribes a tus clientes desde un correo gratuito.",
+      "Pagas licencias de Google y de Microsoft, y no sabes cuál se usa.",
+      "Vas a comprar computadores y no sabes cuáles te sirven.",
+    ],
+    includes: [
+      "Comparación de Google Workspace y Microsoft 365 según tu operación",
+      "Cálculo del costo por persona y del costo de cambiarse",
+      "Definición de correos corporativos con dominio propio y su protección",
+      "Recomendación de equipos por puesto: Windows, MacBook o Chromebook",
+      "Plan de traslado de correos y archivos por etapas",
+    ],
+    tools: ["Google Workspace", "Microsoft 365", "Gmail", "Outlook", "Teams", "Meet"],
+    segments: ["emprendedores", "pymes", "empresas"],
+  },
+  {
     slug: "estrategia-comercial",
     title: "Estrategia Comercial Digital",
     shortTitle: "Estrategia Comercial",
@@ -682,6 +724,13 @@ export const SERVICES: Service[] = RAW_SERVICES.map((s) => ({
 
 
 export const SEARCH_TAGS: Record<string, string[]> = {
+  'ecosistemas-de-trabajo': [
+    'ecosistema', 'ecosistemas de trabajo', 'google o microsoft', 'google vs microsoft', 'google workspace',
+    'microsoft 365', 'office 365', 'office', 'gmail', 'outlook', 'correo', 'correo corporativo',
+    'correo con dominio', 'correo electronico', 'drive', 'onedrive', 'sharepoint', 'teams', 'meet',
+    'excel', 'licencias', 'macbook', 'mac', 'windows', 'chromebook', 'notebook', 'computadores',
+    'que computador comprar', 'copilot', 'gemini',
+  ],
   'estrategia-comercial': [
     'estrategia comercial', 'asesoria comercial', 'vender mas', 'ventas', 'no vendo', 'marketing',
     'marketing digital', 'publicidad', 'cuentas publicitarias', 'anuncios', 'meta ads', 'google ads',

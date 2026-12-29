@@ -294,6 +294,36 @@ export const SERVICE_DESCRIPTIONS: Record<string, ServiceDescriptionContent> = {
     ctaQuestion: "¿Por dónde empezarías a automatizar con IA en tu negocio?",
   },
 
+  "ecosistemas-de-trabajo": {
+    info: [
+      "Google Workspace y Microsoft 365 resuelven lo mismo de maneras distintas: correo, archivos, documentos y reuniones. Cuál te conviene depende de cómo trabaja tu equipo.",
+      "Comparamos ambos según tu operación y tus costos, y definimos qué computador necesita cada puesto.",
+    ],
+    coverage: [
+      "Comparación de Google Workspace y Microsoft 365",
+      "Correo corporativo con dominio propio",
+      "Costo por persona y costo de cambiarse",
+      "Equipos por puesto: Windows, MacBook o Chromebook",
+      "Plan de traslado de correos y archivos",
+    ],
+    hook: "Elige con qué va a trabajar tu empresa antes de pagar.",
+    pain: [
+      "Escribes a tus clientes desde un correo gratuito.",
+      "Pagas dos ecosistemas y no sabes cuál se usa.",
+      "Tus archivos están repartidos en varias nubes.",
+    ],
+    problem:
+      "Las herramientas se suman solas: un Gmail aquí, un Office allá. Sin una decisión, se paga de más y nadie controla las cuentas.",
+    solution: [
+      { title: "Comparación neutral", desc: "Los mismos criterios para Google y Microsoft." },
+      { title: "Costo completo", desc: "Licencias, migración, capacitación y equipos." },
+      { title: "Equipo por puesto", desc: "Windows, MacBook o Chromebook según la tarea." },
+    ],
+    satisfaction:
+      "Terminas con un ecosistema elegido con razones, correos con tu dominio y costos claros.",
+    ctaQuestion: "¿Sabes cuánto pagas por persona y qué usa de verdad?",
+  },
+
   "estrategia-comercial": {
     info: [
       "Vender por canales digitales tiene varias piezas: a quién le hablas, cómo te ves, por dónde llegas, qué dices en la llamada y cómo te pagan. Cuando cada una va por su lado, se pierden ventas.",

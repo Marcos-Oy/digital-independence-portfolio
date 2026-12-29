@@ -131,6 +131,11 @@ const SERVICE_SUGGESTED_QUESTIONS: Record<string, string[]> = {
     "¿Qué es un clon digital?",
     "¿Automatizan con N8N o ManyChat?",
   ],
+  "ecosistemas-de-trabajo": [
+    "¿Me conviene Google o Microsoft?",
+    "¿Cuánto cuesta por persona?",
+    "¿Windows, MacBook o Chromebook?",
+  ],
   "estrategia-comercial": [
     "¿Qué incluye la asesoría comercial?",
     "¿Me ayudan con mi logo y mis colores?",

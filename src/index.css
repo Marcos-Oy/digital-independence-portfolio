@@ -46,6 +46,8 @@
     /* Colores de la marca verbal - MOT[IA]RZO - LABS */
     --brand-blue: 222 100% 30%;
     --brand-teal: 158 60% 42%;
+    /* Verde exacto del logo (#00C25F) */
+    --brand-green: 149 100% 38%;
 
     --gradient-brand: linear-gradient(135deg, hsl(213, 100%, 30%), hsl(175, 55%, 45%));
     --gradient-brand-hover: linear-gradient(135deg, hsl(213, 100%, 25%), hsl(175, 55%, 38%));
@@ -95,6 +97,8 @@
     /* Marca verbal en dark: versiones más luminosas para contraste */
     --brand-blue: 213 90% 62%;
     --brand-teal: 158 55% 52%;
+    /* Verde exacto del logo (#00C25F) */
+    --brand-green: 149 100% 38%;
 
     --gradient-brand: linear-gradient(135deg, hsl(213, 90%, 44%), hsl(175, 55%, 30%));
     --gradient-brand-hover: linear-gradient(135deg, hsl(213, 90%, 38%), hsl(175, 55%, 25%));

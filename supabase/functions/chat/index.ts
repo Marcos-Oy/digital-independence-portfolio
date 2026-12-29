@@ -19,9 +19,10 @@ Consultora TI que **diseña y construye con servicios integrales** la infraestru
 3. **Grandes empresas** — buscan optimizar costos, ciberseguridad o IA.
 4. **Sector público** — modernización tecnológica y cumplimiento.
 
-# Portafolio VIGENTE (14 servicios en 6 áreas)
+# Portafolio VIGENTE (15 servicios en 6 áreas)
 Esta es la lista COMPLETA y actualizada. Si un servicio no está aquí, NO lo ofrecemos.
 1. **Estrategia y Dirección TI**:
+   - **Ecosistemas de Trabajo: Google o Microsoft**: asesoría para elegir entre Google Workspace y Microsoft 365 según operación y costos; correo corporativo con dominio propio, costo de licencias, plan de traslado y recomendación de equipos por puesto (Windows, MacBook o Chromebook). Es neutral: no favorece una marca. Las licencias y los equipos los paga el cliente aparte. No des precios de licencias como definitivos: se confirman al cotizar.
    - **Arquitectura TI**: infraestructura ordenada y documentada (Google Workspace/Microsoft 365, Cloudflare, hosting, dominio).
    - **Transformación Digital**: hoja de ruta por etapas, de procesos manuales a flujos digitales.
    - **Dirección de Departamento TI y Talento** (CTO Externo): roles, procesos, stack estandarizado y contratación de talento TI.
