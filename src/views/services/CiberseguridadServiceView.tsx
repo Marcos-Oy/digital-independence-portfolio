@@ -3,6 +3,8 @@ import PageMeta from "@/views/shared/PageMeta";
 import SiteNavbarView from "@/views/SiteNavbarView";
 import SiteFooterView from "@/views/SiteFooterView";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceFitBlock from "@/views/shared/ServiceFitBlock";
+import ServiceVsl from "@/views/shared/ServiceVsl";
 import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
 import AiGovernanceServicesSection, { AI_GOVERNANCE_SERVICES } from "@/views/shared/AiGovernanceServicesSection";
 import {
@@ -500,14 +502,7 @@ const CiberseguridadServiceView = () => {
             </ScrollReveal>
 
             <ScrollReveal delay={120} variant="scale">
-              <img
-                src={csRiesgo}
-                alt="Organización representada como sistemas digitales interconectados con puntos de exposición al riesgo"
-                width={1536}
-                height={1024}
-                loading="lazy"
-                className="w-full rounded-3xl border border-border object-cover shadow-card"
-              />
+              <ServiceVsl slug="ciberseguridad" />
             </ScrollReveal>
           </div>
 
@@ -1067,31 +1062,13 @@ const CiberseguridadServiceView = () => {
 
       {/* ============ ¿PARA QUIÉN ES? ============ */}
       <section className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <ScrollReveal className="text-center mb-14">
-            <PillLabel>¿Para quién es este servicio?</PillLabel>
-            <h2 className="font-heading font-bold text-2xl md:text-4xl text-foreground mt-5 leading-tight">
-              Ciberseguridad para distintos niveles de exposición
-            </h2>
-          </ScrollReveal>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {AUDIENCES.map((audience, i) => (
-              <ScrollReveal key={audience.title} delay={i * 70}>
-                <div className="text-center">
-                  <span className="inline-flex w-16 h-16 rounded-2xl bg-primary/8 border border-primary/15 items-center justify-center mb-4">
-                    <audience.icon className="w-7 h-7 text-primary" strokeWidth={1.5} />
-                  </span>
-                  <h3 className="font-heading font-bold text-sm md:text-base text-foreground leading-snug mb-2">
-                    {audience.title}
-                  </h3>
-                  <p className="text-xs md:text-sm text-muted-foreground leading-relaxed max-w-[220px] mx-auto">
-                    {audience.desc}
-                  </p>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
+        <div className="container mx-auto px-4 max-w-6xl">
+          <ServiceFitBlock
+            title="Ciberseguridad para distintos niveles de exposición"
+            items={AUDIENCES}
+            image={csRiesgo}
+            imageAlt="Organización representada como sistemas digitales interconectados con puntos de exposición al riesgo"
+          />
         </div>
       </section>
 

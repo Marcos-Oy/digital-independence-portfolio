@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import SiteNavbarView from "@/views/SiteNavbarView";
 import SiteFooterView from "@/views/SiteFooterView";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceFitBlock from "@/views/shared/ServiceFitBlock";
+import ServiceVsl from "@/views/shared/ServiceVsl";
 import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
 import {
   ArrowLeft,
@@ -232,44 +234,27 @@ const PaginasWebServiceView = () => {
       {/* ============ PROBLEMA → SOLUCIÓN ============ */}
       <section className="py-16 md:py-20 bg-muted">
         <div className="container mx-auto px-4 max-w-6xl">
-          <div className="grid lg:grid-cols-[1fr_auto_1.3fr] gap-10 lg:gap-8 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
             <ScrollReveal>
-              <h2 className="font-heading font-bold text-xl md:text-2xl text-foreground mb-4 leading-snug">
+              <h2 className="font-heading font-bold text-2xl md:text-4xl text-foreground mb-5 leading-tight">
                 Tu empresa puede estar perdiendo oportunidades todos los días
               </h2>
-              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+              <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
                 Una página web lenta, desactualizada o que no aparece en Google puede hacer
                 que tus potenciales clientes elijan a tu competencia.
               </p>
+              <h3 className="font-heading font-bold text-lg md:text-xl text-foreground mt-8 mb-3 leading-snug">
+                La solución: Desarrollo web + SEO + Conversión
+              </h3>
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+                Creamos páginas web profesionales pensadas para atraer, convencer y
+                convertir. No solo diseñamos sitios bonitos, construimos herramientas
+                digitales que generan resultados.
+              </p>
             </ScrollReveal>
 
-            <ScrollReveal delay={80} variant="scale" className="hidden lg:flex">
-              <span className="inline-flex w-14 h-14 rounded-full gradient-brand items-center justify-center shadow-brand">
-                <ArrowRight className="w-6 h-6 text-primary-foreground" />
-              </span>
-            </ScrollReveal>
-
-            <ScrollReveal delay={140}>
-              <div className="grid sm:grid-cols-2 gap-6 items-center">
-                <div>
-                  <h3 className="font-heading font-bold text-lg md:text-xl text-foreground mb-3 leading-snug">
-                    La solución: Desarrollo web + SEO + Conversión
-                  </h3>
-                  <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                    Creamos páginas web profesionales pensadas para atraer, convencer y
-                    convertir. No solo diseñamos sitios bonitos, construimos herramientas
-                    digitales que generan resultados.
-                  </p>
-                </div>
-                <img
-                  src={webSolucionLaptop}
-                  alt="Profesional trabajando en el desarrollo de una página web"
-                  width={1024}
-                  height={768}
-                  loading="lazy"
-                  className="w-full rounded-2xl border border-border object-cover shadow-card"
-                />
-              </div>
+            <ScrollReveal delay={120} variant="scale">
+              <ServiceVsl slug="presencia-digital" />
             </ScrollReveal>
           </div>
         </div>
@@ -407,28 +392,13 @@ const PaginasWebServiceView = () => {
 
       {/* ============ ¿PARA QUIÉN ES? ============ */}
       <section className="py-16 md:py-24 bg-background">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <ScrollReveal className="text-center mb-14">
-            <PillLabel>¿Para quién es este servicio?</PillLabel>
-            <h2 className="font-heading font-bold text-2xl md:text-4xl text-foreground mt-5 leading-tight">
-              Ideal para empresas y profesionales que...
-            </h2>
-          </ScrollReveal>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {FIT_ITEMS.map((item, i) => (
-              <ScrollReveal key={item.title} delay={i * 70}>
-                <div className="text-center">
-                  <span className="inline-flex w-16 h-16 rounded-2xl bg-primary/8 border border-primary/15 items-center justify-center mb-4">
-                    <item.icon className="w-7 h-7 text-primary" strokeWidth={1.5} />
-                  </span>
-                  <p className="font-heading font-semibold text-sm md:text-base text-foreground leading-snug max-w-[210px] mx-auto">
-                    {item.title}
-                  </p>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
+        <div className="container mx-auto px-4 max-w-6xl">
+          <ServiceFitBlock
+            title="Ideal para empresas y profesionales que..."
+            items={FIT_ITEMS}
+            image={webSolucionLaptop}
+            imageAlt="Profesional trabajando en el desarrollo de una página web"
+          />
         </div>
       </section>
 

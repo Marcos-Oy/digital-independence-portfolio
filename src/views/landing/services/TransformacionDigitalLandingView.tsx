@@ -16,7 +16,7 @@ import {
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
 import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
-import LandingVsl from "@/views/landing/LandingVsl";
+import ServiceVsl from "@/views/shared/ServiceVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
@@ -257,7 +257,7 @@ const TransformacionDigitalLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingVsl slug="transformacion-digital" />
+          <ServiceVsl slug="transformacion-digital" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

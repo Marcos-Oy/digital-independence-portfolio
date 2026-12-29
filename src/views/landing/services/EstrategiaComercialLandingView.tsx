@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import LandingVsl from "@/views/landing/LandingVsl";
+import ServiceVsl from "@/views/shared/ServiceVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import CommercialStrategyServicesSection from "@/views/shared/CommercialStrategyServicesSection";
 import LandingHeader from "@/views/landing/LandingHeader";
@@ -119,7 +119,7 @@ const EstrategiaComercialLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingVsl slug="estrategia-comercial" />
+          <ServiceVsl slug="estrategia-comercial" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

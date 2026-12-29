@@ -3,6 +3,8 @@ import PageMeta from "@/views/shared/PageMeta";
 import SiteNavbarView from "@/views/SiteNavbarView";
 import SiteFooterView from "@/views/SiteFooterView";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceFitBlock from "@/views/shared/ServiceFitBlock";
+import ServiceVsl from "@/views/shared/ServiceVsl";
 import {
   Accordion,
   AccordionContent,
@@ -261,14 +263,7 @@ const EstrategiaComercialServiceView = () => {
             </ScrollReveal>
 
             <ScrollReveal delay={120} variant="scale">
-              <img
-                src={comProblema}
-                alt="Dueño de negocio preocupado mirando los resultados en su notebook"
-                width={1280}
-                height={960}
-                loading="lazy"
-                className="w-full rounded-3xl border border-border object-cover shadow-card"
-              />
+              <ServiceVsl slug="estrategia-comercial" />
             </ScrollReveal>
           </div>
 
@@ -548,28 +543,13 @@ const EstrategiaComercialServiceView = () => {
 
       {/* ============ ¿PARA QUIÉN ES? ============ */}
       <section className="py-16 md:py-24 bg-muted">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <ScrollReveal className="text-center mb-14">
-            <PillLabel>¿Para quién es este servicio?</PillLabel>
-            <h2 className="font-heading font-bold text-2xl md:text-4xl text-foreground mt-5 leading-tight">
-              Este servicio tiene sentido cuando…
-            </h2>
-          </ScrollReveal>
-
-          <div className="grid grid-cols-2 lg:grid-cols-5 gap-8">
-            {FIT_ITEMS.map((item, i) => (
-              <ScrollReveal key={item.title} delay={i * 70}>
-                <div className="text-center">
-                  <span className="inline-flex w-16 h-16 rounded-2xl bg-primary/8 border border-primary/15 items-center justify-center mb-4">
-                    <item.icon className="w-7 h-7 text-primary" strokeWidth={1.5} />
-                  </span>
-                  <p className="font-heading font-semibold text-sm md:text-base text-foreground leading-snug max-w-[200px] mx-auto">
-                    {item.title}
-                  </p>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
+        <div className="container mx-auto px-4 max-w-6xl">
+          <ServiceFitBlock
+            title="Este servicio tiene sentido cuando…"
+            items={FIT_ITEMS}
+            image={comProblema}
+            imageAlt="Dueño de negocio preocupado mirando los resultados en su notebook"
+          />
         </div>
       </section>
 

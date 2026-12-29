@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import LandingVsl from "@/views/landing/LandingVsl";
+import ServiceVsl from "@/views/shared/ServiceVsl";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import CloudProvidersSection from "@/views/shared/CloudProvidersSection";
 import CloudServicesSection from "@/views/shared/CloudServicesSection";
@@ -123,7 +123,7 @@ const MigracionNubeLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <LandingVsl slug="migracion-administracion-nube" />
+          <ServiceVsl slug="migracion-administracion-nube" />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">
