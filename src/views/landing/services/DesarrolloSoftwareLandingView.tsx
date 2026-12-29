@@ -25,13 +25,14 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
 import WistiaEmbed from "@/views/shared/WistiaEmbed";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
 import LandingCtaButton from "@/views/landing/LandingCtaButton";
 import RightClientSection from "@/views/landing/RightClientSection";
-import { getServiceLandingWistiaId } from "@/models/serviceLandingContent";
+import { SOFTWARE_LANDING_WISTIA_ID } from "@/models/serviceLandingContent";
 import { useLandingController } from "@/controllers/landing/useLandingController";
 import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "@/views/shared/BackgroundBlobs";
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
@@ -300,7 +301,7 @@ const DesarrolloSoftwareLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <WistiaEmbed mediaId={getServiceLandingWistiaId("desarrollo-software")} />
+          <WistiaEmbed mediaId={SOFTWARE_LANDING_WISTIA_ID} />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">
@@ -468,6 +469,7 @@ const DesarrolloSoftwareLandingView = () => {
                 </li>
               ))}
             </ul>
+            <ServiceTechLogos slug="desarrollo-software" className="mt-10 max-w-4xl mx-auto" />
           </div>
 
           <div className="mb-16">

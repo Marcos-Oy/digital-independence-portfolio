@@ -1,6 +1,7 @@
 import { XCircle } from "lucide-react";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import WistiaEmbed from "@/views/shared/WistiaEmbed";
+import LandingHeroImage from "@/views/landing/LandingHeroImage";
+import heroImage from "@/assets/services/td-hero.jpg";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
@@ -53,7 +54,10 @@ const GeneralLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <WistiaEmbed mediaId="68c4rkopry" />
+          <LandingHeroImage
+            src={heroImage}
+            alt="Equipo colaborando en la mejora tecnológica de su empresa en una oficina luminosa"
+          />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">
@@ -136,7 +140,7 @@ const GeneralLandingView = () => {
               Qué hacemos exactamente en cada servicio
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              12 soluciones agrupadas en 6 áreas. Abre la que te interesa: el problema que resuelve, qué
+              14 soluciones agrupadas en 6 áreas. Abre la que te interesa: el problema que resuelve, qué
               hacemos y qué obtienes.
             </p>
           </ScrollReveal>

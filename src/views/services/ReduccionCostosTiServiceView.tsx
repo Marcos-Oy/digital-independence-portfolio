@@ -3,6 +3,7 @@ import PageMeta from "@/views/shared/PageMeta";
 import SiteNavbarView from "@/views/SiteNavbarView";
 import SiteFooterView from "@/views/SiteFooterView";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
 import {
   Accordion,
   AccordionContent,
@@ -548,6 +549,8 @@ const ReduccionCostosTiServiceView = () => {
               </ScrollReveal>
             ))}
           </div>
+
+          <ServiceTechLogos slug="optimizacion-costos-ti" />
         </div>
       </section>
 

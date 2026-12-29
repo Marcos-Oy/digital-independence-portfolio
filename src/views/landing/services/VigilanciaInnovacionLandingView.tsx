@@ -17,18 +17,19 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import WistiaEmbed from "@/views/shared/WistiaEmbed";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
+import LandingHeroImage from "@/views/landing/LandingHeroImage";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
 import LandingCtaButton from "@/views/landing/LandingCtaButton";
 import RightClientSection from "@/views/landing/RightClientSection";
-import { getServiceLandingWistiaId } from "@/models/serviceLandingContent";
 import { useLandingController } from "@/controllers/landing/useLandingController";
 import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "@/views/shared/BackgroundBlobs";
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
+import viHero from "@/assets/vigilancia-hero.jpg";
 import viInfoxicacion from "@/assets/vigilancia-infoxicacion.jpg";
 import viRadar from "@/assets/vigilancia-radar.jpg";
 import viResultado from "@/assets/vigilancia-resultado.jpg";
@@ -241,7 +242,10 @@ const VigilanciaInnovacionLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <WistiaEmbed mediaId={getServiceLandingWistiaId("vigilancia-innovacion")} />
+          <LandingHeroImage
+            src={viHero}
+            alt="Sistema de inteligencia estratégica que observa señales de tecnología, mercado, competencia y regulación convergiendo en un análisis central"
+          />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">
@@ -405,6 +409,7 @@ const VigilanciaInnovacionLandingView = () => {
                 </li>
               ))}
             </ul>
+            <ServiceTechLogos slug="vigilancia-innovacion" className="mt-10 max-w-4xl mx-auto" />
           </div>
 
           <div>

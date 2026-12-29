@@ -294,6 +294,66 @@ export const SERVICE_DESCRIPTIONS: Record<string, ServiceDescriptionContent> = {
     ctaQuestion: "¿Por dónde empezarías a automatizar con IA en tu negocio?",
   },
 
+  "estrategia-comercial": {
+    info: [
+      "Vender por canales digitales tiene varias piezas: a quién le hablas, cómo te ves, por dónde llegas, qué dices en la llamada y cómo te pagan. Cuando cada una va por su lado, se pierden ventas.",
+      "Te asesoramos para ordenar ese recorrido completo, o solo la parte que te falta hoy.",
+    ],
+    coverage: [
+      "Nicho, posicionamiento y marketing digital",
+      "Logo, tipo de logo, colorimetría y tono",
+      "Cuentas publicitarias, contenido, landing pages y web",
+      "CRM, llamadas de venta y objeciones",
+      "Pasarelas de pago, máquinas POS y cuentas bancarias",
+    ],
+    hook: "Que tu negocio se entienda, se encuentre y se venda.",
+    pain: [
+      "Te preguntan el precio y desaparecen.",
+      "Pagas anuncios sin saber si funcionan.",
+      "Tu imagen no representa lo que ofreces.",
+    ],
+    problem:
+      "Es común partir por el logo, seguir con los anuncios y preguntarse por el cliente al final. Así se gasta en llegar a personas que no van a comprar.",
+    solution: [
+      { title: "Primero el nicho", desc: "Definimos a quién le vendes antes de invertir." },
+      { title: "Todo conectado", desc: "Contenido, anuncio, landing y CRM en un solo recorrido." },
+      { title: "Venta preparada", desc: "Guion, objeciones y medios de pago listos." },
+    ],
+    satisfaction:
+      "Terminas con un nicho claro, una imagen coherente y una forma de vender y cobrar que puedes repetir.",
+    ctaQuestion: "De las últimas diez personas que te preguntaron, ¿cuántas compraron?",
+  },
+
+  "migracion-administracion-nube": {
+    info: [
+      "Migrar a la nube es mover aplicaciones, datos y servidores desde tu oficina a un proveedor como Azure, Google Cloud, Oracle Cloud o AWS. Puede ser total o gradual, y no todos los sistemas deben moverse.",
+      "Nos encargamos del plan, del traslado por etapas y de lo que viene después: monitoreo, respaldos, accesos y control del gasto mensual.",
+    ],
+    coverage: [
+      "Inventario de sistemas y estrategia para cada uno",
+      "Comparación de proveedores y costo mensual estimado",
+      "Migración de servidores, aplicaciones y bases de datos",
+      "Administración, monitoreo y control de costos (FinOps)",
+      "Accesos, cifrado, respaldos y plan de recuperación",
+    ],
+    hook: "Lleva tu empresa a la nube con un plan, y con alguien que la administre.",
+    pain: [
+      "Tu sistema principal depende de un servidor en la oficina.",
+      "Nunca has probado restaurar tus respaldos.",
+      "La factura de la nube crece y nadie sabe explicar por qué.",
+    ],
+    problem:
+      "Sin un plan, el desorden de la oficina se traslada completo a la nube: los mismos accesos, los mismos respaldos sin probar y una factura mensual difícil de explicar.",
+    solution: [
+      { title: "Plan antes que traslado", desc: "Definimos qué se mueve, qué se queda y qué se retira." },
+      { title: "Migración por oleadas", desc: "Partimos por lo menos riesgoso, siempre con plan de reversa." },
+      { title: "Administración mensual", desc: "Seguimos a cargo de la operación y del gasto." },
+    ],
+    satisfaction:
+      "Tus sistemas quedan disponibles desde cualquier lugar, con costos visibles, accesos ordenados y respaldos probados.",
+    ctaQuestion: "Si tu servidor fallara mañana, ¿cuánto tardarías en volver a operar?",
+  },
+
   "integracion-plataformas": {
     info: [
       "Cuando una empresa ya invirtió en varias plataformas (CRM, ERP, e-commerce, contabilidad) pero ninguna se habla con la otra, el problema no es falta de herramientas, es falta de conexión entre ellas.",

@@ -22,18 +22,19 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import WistiaEmbed from "@/views/shared/WistiaEmbed";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
+import LandingHeroImage from "@/views/landing/LandingHeroImage";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
 import LandingCtaButton from "@/views/landing/LandingCtaButton";
 import RightClientSection from "@/views/landing/RightClientSection";
-import { getServiceLandingWistiaId } from "@/models/serviceLandingContent";
 import { useLandingController } from "@/controllers/landing/useLandingController";
 import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "@/views/shared/BackgroundBlobs";
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
+import dashHero from "@/assets/services/dash-hero.jpg";
 import dashProblema from "@/assets/services/dash-problema.jpg";
 import dashSolucion from "@/assets/services/dash-solucion.jpg";
 import dashResultado from "@/assets/services/dash-resultado.jpg";
@@ -277,7 +278,10 @@ const DashboardsKpiLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <WistiaEmbed mediaId={getServiceLandingWistiaId("dashboards-kpi")} />
+          <LandingHeroImage
+            src={dashHero}
+            alt="Equipo directivo analizando dashboards con indicadores del negocio en una sala luminosa"
+          />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">
@@ -443,6 +447,7 @@ const DashboardsKpiLandingView = () => {
                 </li>
               ))}
             </ul>
+            <ServiceTechLogos slug="dashboards-kpi" className="mt-10 max-w-4xl mx-auto" />
           </div>
 
           <div className="mb-16">

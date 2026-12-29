@@ -131,6 +131,16 @@ const SERVICE_SUGGESTED_QUESTIONS: Record<string, string[]> = {
     "¿Qué es un clon digital?",
     "¿Automatizan con N8N o ManyChat?",
   ],
+  "estrategia-comercial": [
+    "¿Qué incluye la asesoría comercial?",
+    "¿Me ayudan con mi logo y mis colores?",
+    "¿Cómo respondo cuando me dicen que está caro?",
+  ],
+  "migracion-administracion-nube": [
+    "¿Migran a Azure, Google Cloud, Oracle Cloud o AWS?",
+    "¿Qué incluye la administración de la nube?",
+    "¿Cómo controlan los costos en la nube?",
+  ],
   "integracion-plataformas": [
     "¿Qué es la Integración de Plataformas?",
     "¿Pueden conectar mi CRM con otros sistemas?",

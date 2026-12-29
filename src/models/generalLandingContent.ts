@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 // Dolor / Problema: específico y verosímil, no genérico. Loss aversion pesa
-// más que gain framing, por eso esta sección va primero, apenas terminado el VSL.
+// más que gain framing, por eso esta sección va primero, justo después del encabezado.
 export const PAIN_POINTS = [
   "No sabes quién tiene acceso a tus cuentas, correos o sistemas si un colaborador se va mañana.",
   "Tus respaldos \"existen\", pero nunca los has probado de verdad.",

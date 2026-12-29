@@ -15,18 +15,19 @@ import {
 } from "lucide-react";
 import PageMeta from "@/views/shared/PageMeta";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import WistiaEmbed from "@/views/shared/WistiaEmbed";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
+import LandingHeroImage from "@/views/landing/LandingHeroImage";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
 import LandingCtaButton from "@/views/landing/LandingCtaButton";
 import RightClientSection from "@/views/landing/RightClientSection";
-import { getServiceLandingWistiaId } from "@/models/serviceLandingContent";
 import { useLandingController } from "@/controllers/landing/useLandingController";
 import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "@/views/shared/BackgroundBlobs";
 import ParticleNetworkBackground from "@/views/shared/ParticleNetworkBackground";
 import ScrollContextIcon from "@/views/shared/ScrollContextIcon";
 import TypewriterText from "@/views/shared/TypewriterText";
+import intHero from "@/assets/services/int-hero.jpg";
 import intProblema from "@/assets/services/int-problema.jpg";
 import intSolucion from "@/assets/services/int-solucion.jpg";
 import intResultado from "@/assets/services/int-resultado.jpg";
@@ -238,7 +239,10 @@ const IntegracionPlataformasLandingView = () => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <WistiaEmbed mediaId={getServiceLandingWistiaId("integracion-plataformas")} />
+          <LandingHeroImage
+            src={intHero}
+            alt="Consultores integrando plataformas y bases de datos de una empresa en una oficina luminosa"
+          />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">
@@ -403,6 +407,7 @@ const IntegracionPlataformasLandingView = () => {
                 </li>
               ))}
             </ul>
+            <ServiceTechLogos slug="integracion-plataformas" className="mt-10 max-w-4xl mx-auto" />
           </div>
 
           <div>

@@ -6,23 +6,18 @@ export interface AreaLandingContent {
   subtext: string;
   painReframe: string;
   rightClient: string;
-  // Placeholder hasta tener un VSL grabado específico para esta área.
-  wistiaMediaId: string;
 }
-
-const SHARED_VSL = "68c4rkopry";
 
 export const AREA_LANDING_CONTENT: Record<ServiceArea, AreaLandingContent> = {
   "estrategia-direccion-ti": {
     eyebrow: "Estrategia y Dirección TI, - MOT[IA]RZO - LABS",
     headline: "Ordena y dirige la estrategia tecnológica de tu negocio",
     subtext:
-      "Arquitectura TI, transformación digital, dirección de TI, dashboards y datos consolidados en un solo lugar.",
+      "Arquitectura TI, migración a la nube, transformación digital, dirección de TI, dashboards y datos consolidados en un solo lugar.",
     painReframe:
       "Si algo de esto te resulta familiar, no es porque no sepas de tecnología. Es porque nadie ha dirigido tu estrategia tecnológica como un sistema completo: arquitectura, datos y decisiones dispersas en vez de trabajar juntas.",
     rightClient:
       "Dueños y gerentes de PyMEs, empresas u organismos públicos que sienten su tecnología desordenada, sin dirección clara ni datos confiables para decidir.",
-    wistiaMediaId: SHARED_VSL,
   },
   "optimizacion-costos": {
     eyebrow: "Optimización y Costos TI, - MOT[IA]RZO - LABS",
@@ -33,18 +28,16 @@ export const AREA_LANDING_CONTENT: Record<ServiceArea, AreaLandingContent> = {
       "Si algo de esto te resulta familiar, no es porque gestiones mal tu presupuesto. Es porque nadie ha auditado a fondo en qué se te está yendo la plata en tecnología, ni te ha dado soporte con reglas claras.",
     rightClient:
       "Dueños y gerentes que sienten que gastan de más en tecnología, o que necesitan soporte técnico continuo y predecible sin armar un equipo TI interno.",
-    wistiaMediaId: SHARED_VSL,
   },
   "desarrollo-presencia": {
     eyebrow: "Desarrollo y Presencia Digital, - MOT[IA]RZO - LABS",
     headline: "Una presencia digital y sistemas que realmente venden",
     subtext:
-      "Sitios web, software a medida e integración de plataformas, todo con criterio técnico.",
+      "Sitios web, software a medida y estrategia comercial, todo con criterio técnico.",
     painReframe:
       "Si algo de esto te resulta familiar, no es porque no sepas de tecnología. Es porque tu presencia digital y tus sistemas se construyeron por separado, sin nadie que los hiciera trabajar juntos.",
     rightClient:
       "Emprendedores y PyMEs sin presencia digital profesional, o con procesos en Excel que no escalan.",
-    wistiaMediaId: SHARED_VSL,
   },
   "ciberseguridad": {
     eyebrow: "Ciberseguridad, - MOT[IA]RZO - LABS",
@@ -55,7 +48,6 @@ export const AREA_LANDING_CONTENT: Record<ServiceArea, AreaLandingContent> = {
       "Si algo de esto te resulta familiar, no es porque hayas sido negligente. Es porque la ciberseguridad real, técnica y humana, casi nunca se hace a tiempo, solo después del primer susto.",
     rightClient:
       "Desde el dueño de PyME sin controles básicos de seguridad hasta la gran empresa que necesita cumplir ISO 27001, NIST CSF 2.0 o la nueva Ley 21.719.",
-    wistiaMediaId: SHARED_VSL,
   },
   "vigilancia-innovacion": {
     eyebrow: "Vigilancia e Innovación Tecnológica, - MOT[IA]RZO - LABS",
@@ -66,7 +58,6 @@ export const AREA_LANDING_CONTENT: Record<ServiceArea, AreaLandingContent> = {
       "Si algo de esto te resulta familiar, no es porque no te informes. Es porque nadie te entrega esa información de forma estructurada y a tiempo para decidir con criterio.",
     rightClient:
       "Gerentes y dueños que toman decisiones tecnológicas y necesitan información estructurada, no solo la opinión de alguien del equipo.",
-    wistiaMediaId: SHARED_VSL,
   },
   "ia-corporativa": {
     eyebrow: "Inteligencia Artificial Corporativa, - MOT[IA]RZO - LABS",
@@ -77,6 +68,5 @@ export const AREA_LANDING_CONTENT: Record<ServiceArea, AreaLandingContent> = {
       "Si algo de esto te resulta familiar, no es porque tu negocio no esté listo para la IA. Es porque nadie ha diagnosticado qué procesos automatizar primero ni cómo conectar la IA de verdad a tu operación.",
     rightClient:
       "PyMEs y empresas con procesos definidos pero ejecutados a mano, listas para liberar a su equipo del trabajo manual repetitivo con IA y automatización.",
-    wistiaMediaId: SHARED_VSL,
   },
 };

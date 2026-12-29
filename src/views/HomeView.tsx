@@ -297,7 +297,7 @@ const HomeView = () => {
                 Tecnología que resuelve problemas reales
               </h2>
               <p className="text-muted-foreground">
-                12 soluciones especializadas en 6 áreas. Cada una pensada en tu operación diaria, no en la tecnología por sí sola.
+                14 soluciones especializadas en 6 áreas. Cada una pensada en tu operación diaria, no en la tecnología por sí sola.
               </p>
             </ScrollReveal>
 

@@ -18,6 +18,8 @@ import {
   Plug,
   Cog,
   BarChart3,
+  CloudUpload,
+  Target,
   type LucideIcon,
 } from "lucide-react";
 import imgArquitectura from "@/assets/services/arquitectura-ti.jpg";
@@ -29,6 +31,8 @@ import imgDesarrollo from "@/assets/services/desarrollo-software.jpg";
 import imgCiberseguridad from "@/assets/services/ciberseguridad.jpg";
 import imgVigilancia from "@/assets/services/vigilancia-innovacion.jpg";
 import imgIA from "@/assets/services/ia-corporativa.jpg";
+import imgMigracionNube from "@/assets/services/migracion-administracion-nube.jpg";
+import imgEstrategiaComercial from "@/assets/services/estrategia-comercial.jpg";
 import imgIntegracionPlataformas from "@/assets/services/integracion-plataformas.jpg";
 import imgAutomatizacion from "@/assets/services/automatizacion-procesos.jpg";
 import imgDashboards from "@/assets/services/dashboards-kpi.jpg";
@@ -78,6 +82,8 @@ const SERVICE_IMAGES: Record<string, string> = {
   "ciberseguridad": imgCiberseguridad,
   "vigilancia-innovacion": imgVigilancia,
   "ia-corporativa": imgIA,
+  "migracion-administracion-nube": imgMigracionNube,
+  "estrategia-comercial": imgEstrategiaComercial,
   "integracion-plataformas": imgIntegracionPlataformas,
   "automatizacion-procesos": imgAutomatizacion,
   "dashboards-kpi": imgDashboards,
@@ -87,7 +93,7 @@ export const AREAS: { id: ServiceArea; label: string; desc: string; icon: Lucide
   {
     id: "estrategia-direccion-ti",
     label: "Estrategia y Dirección TI",
-    desc: "Diseñamos y construimos con servicios integrales la infraestructura tecnológica de tu negocio: arquitectura, transformación digital y dirección estratégica activa.",
+    desc: "Diseñamos y construimos con servicios integrales la infraestructura tecnológica de tu negocio: arquitectura, nube, transformación digital y dirección estratégica activa.",
     icon: LayoutGrid,
   },
   {
@@ -99,7 +105,7 @@ export const AREAS: { id: ServiceArea; label: string; desc: string; icon: Lucide
   {
     id: "desarrollo-presencia",
     label: "Desarrollo y Presencia Digital",
-    desc: "Sitios web y software a medida con criterio técnico. Desde tu primera página hasta sistemas que escalan.",
+    desc: "Sitios web, software a medida y estrategia comercial con criterio técnico. Desde tu primera página hasta sistemas que escalan.",
     icon: Layers,
   },
   {
@@ -471,6 +477,84 @@ const RAW_SERVICES: Omit<Service, "image">[] = [
     segments: ["pymes", "empresas", "publico"],
   },
   {
+    slug: "estrategia-comercial",
+    title: "Estrategia Comercial Digital",
+    shortTitle: "Estrategia Comercial",
+    navLabel: "Vende más y mejor",
+    area: "desarrollo-presencia",
+    areaLabel: "Desarrollo y Presencia Digital",
+    icon: Target,
+    tagline: "Nicho, imagen, publicidad, ventas y cobro en un solo plan.",
+    summary:
+      "Asesoría comercial digital: nicho, logo y colorimetría, contenido, cuentas publicitarias, landing pages, CRM, llamadas de venta, objeciones y medios de pago.",
+    description:
+      "Te asesoramos en todo el recorrido comercial de tu negocio: identificar tu nicho, ordenar tu imagen (logo, tipo de logo, colores y tono), definir contenido, landing y posicionamiento web, organizar tus cuentas publicitarias, elegir y ordenar tu CRM, preparar la llamada de ventas con sus objeciones, y escoger pasarela de pago, máquina POS y cuenta bancaria.",
+    approach:
+      "Partimos por revisar qué vendes, a quién y dónde se pierden los interesados. Con eso definimos nicho y oferta, ordenamos la imagen y preparamos la captación. Luego practicamos la venta contigo, dejamos el CRM y los medios de pago funcionando, y ajustamos según los números.",
+    addedValue: [
+      "Primero definimos a quién le vendes y recién después recomendamos invertir en imagen o anuncios.",
+      "Cuentas publicitarias, CRM y medios de pago quedan a tu nombre y bajo tu control.",
+      "Practicamos contigo la llamada de ventas, con tus clientes y tus objeciones reales.",
+    ],
+    rightClient:
+      "Emprendedor, profesional independiente o PyME con un buen producto o servicio, que necesita ordenar su nicho, su imagen, su publicidad y su forma de vender.",
+    valuePromise:
+      "Un nicho claro, una imagen coherente, publicidad que sabes leer y una forma de vender y cobrar que puedes repetir.",
+    painPoints: [
+      "Te preguntan el precio, respondes y no vuelves a saber de esa persona.",
+      "Pagas publicidad y no sabes si te trajo algún cliente.",
+      "Tu logo, tus redes y tu web parecen de negocios distintos.",
+    ],
+    includes: [
+      "Identificación de nicho, posicionamiento y asesoría en marketing digital",
+      "Imagen de tu negocio: logo, tipo de logo, colorimetría y tono",
+      "Cuentas publicitarias, estrategia de contenido, landing pages y web",
+      "Consultoría en CRM, llamadas de venta y manejo de objeciones",
+      "Pasarelas de pago, máquinas POS y cuentas bancarias",
+    ],
+    tools: ["HubSpot", "Canva", "ManyChat", "Webpay", "Mercado Pago", "Flow"],
+    segments: ["emprendedores", "pymes"],
+  },
+  {
+    slug: "migracion-administracion-nube",
+    title: "Migración y Administración de la Nube",
+    shortTitle: "Migración y Nube",
+    navLabel: "Lleva tu empresa a la nube",
+    area: "estrategia-direccion-ti",
+    areaLabel: "Estrategia y Dirección TI",
+    icon: CloudUpload,
+    tagline: "Azure, Google Cloud, Oracle Cloud y AWS, migrados y administrados.",
+    summary:
+      "Migramos tus servidores, aplicaciones y bases de datos a Azure, Google Cloud, Oracle Cloud o AWS, y administramos costos, accesos y respaldos cada mes.",
+    description:
+      "Evaluamos tus servidores, aplicaciones y bases de datos, definimos qué conviene mover, rediseñar, reemplazar, mantener o dar de baja, y elegimos el proveedor según tus sistemas, tu presupuesto y dónde deben quedar tus datos. Migramos por etapas y seguimos a cargo de la operación: monitoreo, respaldos, accesos y control de costos (FinOps).",
+    approach:
+      "Partimos con un inventario y un costo mensual estimado, preparamos una base segura (cuentas, accesos con MFA, respaldos y límites de gasto) y hacemos un piloto con una carga de bajo riesgo. Luego trasladamos el resto por oleadas, cada una con pruebas y plan de reversa, y pasamos a la administración mensual con un informe claro.",
+    addedValue: [
+      "Recomendamos el proveedor que calza con tu caso, incluso si la respuesta es no migrar un sistema.",
+      "Los límites y alertas de gasto se configuran antes de mover la primera carga.",
+      "Las cuentas quedan a nombre de tu empresa, con documentación y una salida definida.",
+    ],
+    rightClient:
+      "PyME, empresa u organismo público con servidores propios que quiere migrar de forma ordenada, o que ya está en la nube y no controla costos, accesos ni respaldos.",
+    valuePromise:
+      "Tus sistemas en la nube que te conviene, migrados por etapas y administrados cada mes, con costos visibles, accesos ordenados y respaldos probados.",
+    painPoints: [
+      "Tu sistema principal corre en un servidor de la oficina que nadie se atreve a reiniciar.",
+      "Tienes respaldos, pero nunca has probado restaurarlos ni sabes cuánto tardarías en volver a operar.",
+      "Ya estás en la nube y la factura crece sin que nadie sepa explicar por qué.",
+    ],
+    includes: [
+      "Evaluación de sistemas y plan de migración con costo estimado",
+      "Migración de servidores, aplicaciones y bases de datos",
+      "Modernización con contenedores o serverless cuando se justifica",
+      "Administración, monitoreo y control de costos (FinOps)",
+      "Accesos con MFA, cifrado, respaldos y plan de recuperación",
+    ],
+    tools: ["Microsoft Azure", "Google Cloud", "Oracle Cloud", "AWS", "Docker", "Kubernetes"],
+    segments: ["pymes", "empresas", "publico"],
+  },
+  {
     slug: "integracion-plataformas",
     title: "Integración de Plataformas y Bases de Datos",
     shortTitle: "Integración de Plataformas",
@@ -598,6 +682,23 @@ export const SERVICES: Service[] = RAW_SERVICES.map((s) => ({
 
 
 export const SEARCH_TAGS: Record<string, string[]> = {
+  'estrategia-comercial': [
+    'estrategia comercial', 'asesoria comercial', 'vender mas', 'ventas', 'no vendo', 'marketing',
+    'marketing digital', 'publicidad', 'cuentas publicitarias', 'anuncios', 'meta ads', 'google ads',
+    'facebook ads', 'instagram', 'contenido', 'estrategia de contenido', 'nicho', 'cliente ideal',
+    'posicionamiento', 'crm', 'landing page', 'embudo', 'logo', 'tipo de logo', 'colorimetria',
+    'colores de marca', 'imagen de marca', 'branding', 'pasarela de pago', 'webpay', 'transbank',
+    'mercado pago', 'maquina pos', 'pos', 'cuenta bancaria', 'llamada de ventas', 'objeciones',
+    'cerrar ventas', 'guion de ventas',
+  ],
+  'migracion-administracion-nube': [
+    'nube', 'cloud', 'azure', 'microsoft azure', 'gcp', 'google cloud', 'oracle cloud', 'oci',
+    'aws', 'amazon web services', 'migrar a la nube', 'migracion nube', 'subir a la nube',
+    'ir a la nube', 'administrar nube', 'administracion cloud', 'servidor', 'servidores',
+    'servidor en la nube', 'maquina virtual', 'datacenter', 'finops', 'factura de la nube',
+    'costos nube', 'kubernetes', 'docker', 'contenedores', 'serverless', 'nube hibrida',
+    'multicloud', 'multi cloud', 'migrar base de datos', 'respaldo en la nube',
+  ],
   'arquitectura-ti': [
     'correo empresa', 'correo corporativo', 'google workspace', 'microsoft 365',
     'office 365', 'dominio', 'hosting', 'servidor', 'nube', 'cloud', 'cloudflare',

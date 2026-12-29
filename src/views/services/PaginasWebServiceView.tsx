@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import SiteNavbarView from "@/views/SiteNavbarView";
 import SiteFooterView from "@/views/SiteFooterView";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
 import {
   ArrowLeft,
   ArrowRight,
@@ -308,6 +309,8 @@ const PaginasWebServiceView = () => {
               </ScrollReveal>
             ))}
           </div>
+
+          <ServiceTechLogos slug="presencia-digital" />
         </div>
       </section>
 

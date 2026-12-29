@@ -22,6 +22,8 @@
 - [Creación y Posicionamiento de Páginas Web](https://www.motiarzo.cl/servicios/presencia-digital): sitios web, SEO, GEO y marketing digital.
 - [Desarrollo de Software](https://www.motiarzo.cl/servicios/desarrollo-software): software a medida, apps web y portales.
 - [Vigilancia e Innovación Tecnológica](https://www.motiarzo.cl/servicios/vigilancia-innovacion): inteligencia estratégica y madurez tecnológica.
+- [Estrategia Comercial Digital](https://www.motiarzo.cl/servicios/estrategia-comercial): asesoría en nicho, logo y colorimetría, contenido, cuentas publicitarias, landing pages, CRM, llamadas de venta, objeciones y medios de pago.
+- [Migración y Administración de la Nube](https://www.motiarzo.cl/servicios/migracion-administracion-nube): migración de servidores, aplicaciones y bases de datos a Azure, Google Cloud, Oracle Cloud y AWS; administración mensual, FinOps, accesos y respaldos.
 - [Integración de Plataformas y Bases de Datos](https://www.motiarzo.cl/servicios/integracion-plataformas): APIs, ERP, CRM y migración de datos.
 - [Automatización de Procesos](https://www.motiarzo.cl/servicios/automatizacion-procesos): flujos automáticos y eliminación de tareas manuales.
 - [Dashboards y KPI](https://www.motiarzo.cl/servicios/dashboards-kpi): indicadores y paneles de gestión en tiempo real.

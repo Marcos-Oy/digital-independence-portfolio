@@ -1,7 +1,7 @@
 import { Navigate } from "react-router-dom";
 import { XCircle, Check } from "lucide-react";
 import ScrollReveal from "@/views/shared/ScrollReveal";
-import WistiaEmbed from "@/views/shared/WistiaEmbed";
+import LandingHeroImage from "@/views/landing/LandingHeroImage";
 import SafeTechLogosCarousel from "@/views/shared/SafeTechLogosCarousel";
 import LandingHeader from "@/views/landing/LandingHeader";
 import LandingFooter from "@/views/landing/LandingFooter";
@@ -9,7 +9,7 @@ import LandingCtaButton from "@/views/landing/LandingCtaButton";
 import RightClientSection from "@/views/landing/RightClientSection";
 import { getServiceBySlug } from "@/models/services";
 import { METHOD_STEPS } from "@/models/generalLandingContent";
-import { getServiceLandingWistiaId, SERVICE_PAIN_REFRAME } from "@/models/serviceLandingContent";
+import { SERVICE_PAIN_REFRAME } from "@/models/serviceLandingContent";
 import { AREA_VISUALS } from "@/models/areaVisuals";
 import { useLandingController } from "@/controllers/landing/useLandingController";
 import { SoftBlob, AccentBlob, LayeredWaveDivider, GlowOrb, SparkleDots } from "@/views/shared/BackgroundBlobs";
@@ -69,7 +69,7 @@ const ServiceLandingView = ({ slug }: ServiceLandingViewProps) => {
         </div>
 
         <ScrollReveal className="container mx-auto px-4 max-w-3xl mt-12" variant="scale">
-          <WistiaEmbed mediaId={getServiceLandingWistiaId(service.slug)} />
+          <LandingHeroImage src={service.image} alt={service.title} />
         </ScrollReveal>
 
         <div className="relative container mx-auto px-4 text-center mt-8">

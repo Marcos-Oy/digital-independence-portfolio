@@ -12,12 +12,12 @@ const CORE_LANDINGS: LandingMeta[] = [
     path: "/landing/general",
     title: "- MOT[IA]RZO - LABS General",
     summary:
-      "Landing principal de captación con el VSL de Marcos Oyarzo: diagnóstico, arquitectura TI, ciberseguridad, automatización e IA.",
+      "Landing principal de captación: diagnóstico, arquitectura TI, ciberseguridad, automatización e IA.",
     status: "activa",
   },
 ];
 
-// Una landing por cada uno de los 12 servicios, bajo /landing/servicio/ para no
+// Una landing por cada uno de los 14 servicios, bajo /landing/servicio/ para no
 // chocar con los slugs de las áreas (p. ej. el servicio "ia-corporativa"
 // comparte slug con su área).
 const SERVICE_LANDINGS: LandingMeta[] = SERVICES.map((s) => ({

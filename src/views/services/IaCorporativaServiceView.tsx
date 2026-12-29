@@ -4,6 +4,7 @@ import PageMeta from "@/views/shared/PageMeta";
 import SiteNavbarView from "@/views/SiteNavbarView";
 import SiteFooterView from "@/views/SiteFooterView";
 import ScrollReveal from "@/views/shared/ScrollReveal";
+import ServiceTechLogos from "@/views/shared/ServiceTechLogos";
 import AiGovernanceServicesSection, { AI_GOVERNANCE_SERVICES } from "@/views/shared/AiGovernanceServicesSection";
 import {
   Accordion,
@@ -721,6 +722,8 @@ const IaCorporativaServiceView = () => {
               ))}
             </ul>
           </ScrollReveal>
+
+          <ServiceTechLogos slug="ia-corporativa" />
         </div>
       </section>
 
